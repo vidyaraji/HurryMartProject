@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    text-align: center;
+}
+
+.offer{
+    font-size: 10px;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+    letter-spacing: 3px;
+    word-spacing: 4px;
+    color:whitesmoke;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.ProductList{
+    margin: 5% auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:20px;
+    align-items: center;
+    width: 96%;
+}
+.error{
+    margin: 10%;
+}
+.WomensWear{
+    text-align: center;
+    background-color: #CFDEE7;
+    margin:1% auto;
+    padding: 0;
+}
+
+.WomensWear h3{
+    margin:2%;
+    padding: 25px;
+    font-size: 25px;
+    letter-spacing: 3px;
+    word-spacing: 4px;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+

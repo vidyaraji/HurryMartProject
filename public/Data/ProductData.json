@@ -1,0 +1,212 @@
+{
+  "Data": [
+    {
+      "key": 1,
+      "name": "Loafers",
+      "type": "casual Sneakers",
+      "price": "600",
+      "img": "http://localhost:3000/Data/assets/shoe1.jpg",
+      "id": "aed7"
+    },
+    {
+      "key": 2,
+      "name": "Bow Heels",
+      "type": "Adidas",
+      "price": "2000",
+      "img": "http://localhost:3000/Data/assets/BowHeels1.jpg",
+      "id": "de21"
+    },
+    {
+      "key": 3,
+      "name": "CowBoy Boots",
+      "type": "Boot Shoe",
+      "price": "1000",
+      "img": "http://localhost:3000/Data/assets/CowBoy.jpg",
+      "id": "fa60"
+    },
+    {
+      "key": 4,
+      "name": "Moccasins",
+      "type": "Sand Cheppal",
+      "price": "1500",
+      "img": "http://localhost:3000/Data/assets/moccains.jpg",
+      "id": "c478"
+    },
+    {
+      "key": 5,
+      "name": "Bovver",
+      "type": "Mens Wear",
+      "price": "1700",
+      "img": "http://localhost:3000/Data/assets/bovver.png",
+      "id": "9a8c"
+    },
+    {
+      "key": 6,
+      "name": "Flip Flops",
+      "type": "Casual Office Sandal",
+      "price": "600",
+      "img": "http://localhost:3000/Data/assets/balletFlat.png",
+      "id": "5f17"
+    },
+    {
+      "key": 7,
+      "name": "Baggy Shoe",
+      "type": "Adidas",
+      "price": "2500",
+      "img": "http://localhost:3000/Data/assets/flipflop.jpg",
+      "id": "0e51"
+    },
+    {
+      "key": 8,
+      "name": "Dress Shoe",
+      "type": "Hyper",
+      "price": "2000",
+      "img": "http://localhost:3000/Data/assets/dressShoe.jpg",
+      "id": "57d9"
+    }
+  ],
+  "Mens": [
+    {
+      "key": 1,
+      "name": "Brown FlipFlop",
+      "type": "Classic Flop",
+      "price": 400,
+      "img": "http://localhost:3000/Data/assets/Mens/img1.jpeg",
+      "id": "d6f7"
+    },
+    {
+      "key": 2,
+      "name": "Rubber Sandals",
+      "type": "Adkeyas",
+      "price": 900,
+      "img": "http://localhost:3000/Data/assets/Mens/img2.jpeg",
+      "id": "7ed8"
+    },
+    {
+      "key": 3,
+      "name": "Formal Shoe",
+      "type": "Gentle Fit",
+      "price": 1500,
+      "img": "http://localhost:3000/Data/assets/Mens/img3.jpeg",
+      "id": "024b"
+    },
+    {
+      "key": 4,
+      "name": "Crogs",
+      "type": "Bata",
+      "price": 600,
+      "img": "http://localhost:3000/Data/assets/Mens/img4.jpg",
+      "id": "d668"
+    },
+    {
+      "key": 5,
+      "name": "Flip Flop",
+      "type": "Casual Wears",
+      "price": 350,
+      "img": "http://localhost:3000/Data/assets/Mens/img5.jpeg",
+      "id": "2be5"
+    },
+    {
+      "key": 6,
+      "name": "Walking Shoe",
+      "type": "Blue Shoe",
+      "price": 2000,
+      "img": "http://localhost:3000/Data/assets/Mens/img6.jpeg",
+      "id": "03cc"
+    }
+  ],
+  "Womens": [
+    {
+      "key": 1,
+      "name": "Boult Heels",
+      "type": "Black Heel Point",
+      "price": 400,
+      "img": "http://localhost:3000/Data/assets/Womens/heels.jpg",
+      "id": "9ad1"
+    },
+    {
+      "key": 2,
+      "name": "Sandals",
+      "type": "Adkeyas",
+      "price": 700,
+      "img": "http://localhost:3000/Data/assets/Womens/sandals.jpg",
+      "id": "9971"
+    },
+    {
+      "key": 3,
+      "name": "Solid Shoe",
+      "type": "Casual",
+      "price": 700,
+      "img": "http://localhost:3000/Data/assets/Womens/SolidShoes.jpg",
+      "id": "45a7"
+    },
+    {
+      "key": 4,
+      "name": "Fancy Cheppal",
+      "type": "Bata",
+      "price": 600,
+      "img": "http://localhost:3000/Data/assets/Womens/fancyCheppal.jpeg",
+      "id": "61f6"
+    },
+    {
+      "key": 5,
+      "name": "Flip Flop",
+      "type": "Casual Wears",
+      "price": 350,
+      "img": "http://localhost:3000/Data/assets/Womens/flipflop.jpeg",
+      "id": "d69e"
+    },
+    {
+      "key": 6,
+      "name": "Walking Shoe",
+      "type": "Blue Shoe",
+      "price": 2150,
+      "img": "http://localhost:3000/Data/assets/Womens/walkingShoe.jpeg",
+      "id": "e86b"
+    }
+  ],
+  "Cart": [
+    {
+      "id": "bb31",
+      "name": "CowBoy Boots",
+      "type": "Boot Shoe",
+      "price": "1000",
+      "img": "http://localhost:3000/Data/assets/CowBoy.jpg"
+    },
+    {
+      "id": "b86e",
+      "name": "CowBoy Boots",
+      "type": "Boot Shoe",
+      "price": "1000",
+      "img": "http://localhost:3000/Data/assets/CowBoy.jpg"
+    },
+    {
+      "id": "9ca1",
+      "name": "Dress Shoe",
+      "type": "Hyper",
+      "price": "2000",
+      "img": "http://localhost:3000/Data/assets/dressShoe.jpg"
+    },
+    {
+      "id": "4992",
+      "name": "Baggy Shoe",
+      "type": "Adidas",
+      "price": "2500",
+      "img": "http://localhost:3000/Data/assets/flipflop.jpg"
+    },
+    {
+      "id": "7cf2",
+      "name": "Walking Shoe",
+      "type": "Blue Shoe",
+      "price": 2000,
+      "img": "http://localhost:3000/Data/assets/Mens/img6.jpeg"
+    },
+    {
+      "id": "646f",
+      "name": "Loafers",
+      "type": "casual Sneakers",
+      "price": "600",
+      "img": "http://localhost:3000/Data/assets/shoe1.jpg"
+    }
+  ]
+}
